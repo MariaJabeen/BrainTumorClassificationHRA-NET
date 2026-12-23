@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.9758007117437723,
+  "best_epoch": 90,
+  "best_val_loss": 0.0924205631017685,
+  "cohen_kappa": 0.9676615517716419,
+  "cross_entropy": 0.07939569516114885,
+  "f1_macro": 0.9753760850122826,
+  "fold": 2,
+  "precision_macro": 0.9752992512299435,
+  "recall_macro": 0.9756923699166606,
+  "train_count": 5618,
+  "validation_count": 1405
+}

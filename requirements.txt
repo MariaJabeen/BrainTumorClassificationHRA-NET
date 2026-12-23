@@ -1,0 +1,16 @@
+# Training (as used for the final models): Python 3.10, TensorFlow 2.10
+# Evaluation / explainability notebooks were also tested with TensorFlow 2.20 (Keras 3).
+tensorflow>=2.10
+keras-tuner
+numpy
+scipy
+pandas
+scikit-learn
+scikit-image
+opencv-python
+h5py
+matplotlib
+seaborn
+lime
+shap
+split-folders

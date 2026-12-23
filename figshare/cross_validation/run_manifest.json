@@ -1,0 +1,42 @@
+{
+  "augmentation": {
+    "brightness_range": [
+      0.1,
+      0.7
+    ],
+    "height_shift_range": 0.2,
+    "horizontal_flip": true,
+    "rescale": 0.00392156862745098,
+    "rotation_range": 20,
+    "vertical_flip": true,
+    "width_shift_range": 0.2
+  },
+  "batch_size": 16,
+  "categories": [
+    "glioma",
+    "meningioma",
+    "pituitary"
+  ],
+  "count": 3064,
+  "dataset_signature": "caa1d36f3397aff1643ea17a765f93d46da3a4f36932896b2a2f300d8cefbda1",
+  "epochs": 100,
+  "folds": 5,
+  "hp": {
+    "dropout": 0.5000000000000001,
+    "filters_s1": 24,
+    "filters_s2": 96,
+    "filters_s3": 128,
+    "filters_s4": 192,
+    "head_filters": 256,
+    "l2_weight": 0.0001,
+    "lr": 0.0001,
+    "optimizer": "adamw"
+  },
+  "image_size": 224,
+  "interpolation": "nearest",
+  "parameter_count": 1108549,
+  "patience": 40,
+  "protocol": "hyra-cv-corrected-4stage-v1",
+  "seed": 42,
+  "tensorflow": "2.20.0"
+}

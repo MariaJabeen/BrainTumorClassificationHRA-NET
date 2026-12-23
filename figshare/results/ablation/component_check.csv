@@ -1,0 +1,6 @@
+model,params,accuracy,precision,recall,f1,paper_accuracy,matches_paper
+HRA-Net (full),1108549,95.42,95.3,94.58,94.88,95.42,True
+w/o channel attention,1092465,93.25,93.06,91.91,92.21,93.25,True
+w/o spatial attention,1108399,92.81,93.09,90.86,91.77,92.81,True
+w/o both attentions,1092315,92.37,91.97,90.46,91.12,92.37,True
+w/o residual,1067301,90.2,91.66,86.63,87.98,90.2,True

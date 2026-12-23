@@ -1,0 +1,16 @@
+# datasets (download separately, see README)
+data/
+figshare/data3064/
+kaggle/kaggel_7023/
+figshare/data3064_cros/
+kaggle/archive5_cros/
+# generated outputs
+HyRA_*_5Fold_corrected_results/
+xai_outputs/
+**/partB_outputs/
+results/data_audit/
+kt_logs*/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.venv/

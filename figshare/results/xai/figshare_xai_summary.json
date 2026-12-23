@@ -1,0 +1,104 @@
+{
+ "n_images": 96,
+ "n_correct": 75,
+ "n_misclassified": 21,
+ "summary": {
+  "all": {
+   "Grad-CAM": {
+    "Deletion AUC (lower better)": 0.4614,
+    "Insertion AUC (higher better)": 0.7383,
+    "Pointing game (%)": 31.25,
+    "Energy in tumor (%)": 9.8533
+   },
+   "LIME": {
+    "Deletion AUC (lower better)": 0.429,
+    "Insertion AUC (higher better)": 0.6781,
+    "Pointing game (%)": 9.375,
+    "Energy in tumor (%)": 2.8897
+   },
+   "SHAP": {
+    "Deletion AUC (lower better)": 0.2686,
+    "Insertion AUC (higher better)": 0.8621,
+    "Pointing game (%)": 16.6667,
+    "Energy in tumor (%)": 8.4002
+   },
+   "Random": {
+    "Deletion AUC (lower better)": 0.508,
+    "Insertion AUC (higher better)": 0.5102,
+    "Pointing game (%)": 3.125,
+    "Energy in tumor (%)": 1.4367
+   }
+  },
+  "correct": {
+   "Grad-CAM": {
+    "Deletion AUC (lower better)": 0.4568,
+    "Insertion AUC (higher better)": 0.7521,
+    "Pointing game (%)": 36.0,
+    "Energy in tumor (%)": 11.629
+   },
+   "LIME": {
+    "Deletion AUC (lower better)": 0.4383,
+    "Insertion AUC (higher better)": 0.6703,
+    "Pointing game (%)": 6.6667,
+    "Energy in tumor (%)": 2.6374
+   },
+   "SHAP": {
+    "Deletion AUC (lower better)": 0.2764,
+    "Insertion AUC (higher better)": 0.8651,
+    "Pointing game (%)": 20.0,
+    "Energy in tumor (%)": 10.0311
+   },
+   "Random": {
+    "Deletion AUC (lower better)": 0.511,
+    "Insertion AUC (higher better)": 0.5141,
+    "Pointing game (%)": 2.6667,
+    "Energy in tumor (%)": 1.3958
+   }
+  },
+  "misclassified": {
+   "Grad-CAM": {
+    "Deletion AUC (lower better)": 0.4781,
+    "Insertion AUC (higher better)": 0.6891,
+    "Pointing game (%)": 14.2857,
+    "Energy in tumor (%)": 3.5116
+   },
+   "LIME": {
+    "Deletion AUC (lower better)": 0.3958,
+    "Insertion AUC (higher better)": 0.7058,
+    "Pointing game (%)": 19.0476,
+    "Energy in tumor (%)": 3.7906
+   },
+   "SHAP": {
+    "Deletion AUC (lower better)": 0.2408,
+    "Insertion AUC (higher better)": 0.8513,
+    "Pointing game (%)": 4.7619,
+    "Energy in tumor (%)": 2.5754
+   },
+   "Random": {
+    "Deletion AUC (lower better)": 0.4973,
+    "Insertion AUC (higher better)": 0.4961,
+    "Pointing game (%)": 4.7619,
+    "Energy in tumor (%)": 1.5824
+   }
+  }
+ },
+ "agreement": {
+  "rho_GradCAM_LIME": {
+   "mean": 0.023,
+   "std": 0.169
+  },
+  "rho_GradCAM_SHAP": {
+   "mean": 0.286,
+   "std": 0.165
+  },
+  "rho_LIME_SHAP": {
+   "mean": 0.122,
+   "std": 0.163
+  }
+ },
+ "tumor_area_pct": 1.44,
+ "time_per_image_s": {
+  "LIME": 4.99,
+  "SHAP": 3.7
+ }
+}

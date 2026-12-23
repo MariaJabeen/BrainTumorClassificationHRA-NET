@@ -1,0 +1,80 @@
+{
+ "n_images": 116,
+ "n_correct": 100,
+ "n_misclassified": 16,
+ "summary": {
+  "all": {
+   "Grad-CAM": {
+    "Deletion AUC (lower better)": 0.2791,
+    "Insertion AUC (higher better)": 0.6848
+   },
+   "LIME": {
+    "Deletion AUC (lower better)": 0.3384,
+    "Insertion AUC (higher better)": 0.6929
+   },
+   "SHAP": {
+    "Deletion AUC (lower better)": 0.2471,
+    "Insertion AUC (higher better)": 0.7819
+   },
+   "Random": {
+    "Deletion AUC (lower better)": 0.3852,
+    "Insertion AUC (higher better)": 0.3881
+   }
+  },
+  "correct": {
+   "Grad-CAM": {
+    "Deletion AUC (lower better)": 0.2956,
+    "Insertion AUC (higher better)": 0.7201
+   },
+   "LIME": {
+    "Deletion AUC (lower better)": 0.3606,
+    "Insertion AUC (higher better)": 0.7077
+   },
+   "SHAP": {
+    "Deletion AUC (lower better)": 0.2631,
+    "Insertion AUC (higher better)": 0.8011
+   },
+   "Random": {
+    "Deletion AUC (lower better)": 0.3973,
+    "Insertion AUC (higher better)": 0.4003
+   }
+  },
+  "misclassified": {
+   "Grad-CAM": {
+    "Deletion AUC (lower better)": 0.176,
+    "Insertion AUC (higher better)": 0.4639
+   },
+   "LIME": {
+    "Deletion AUC (lower better)": 0.1998,
+    "Insertion AUC (higher better)": 0.6009
+   },
+   "SHAP": {
+    "Deletion AUC (lower better)": 0.1471,
+    "Insertion AUC (higher better)": 0.6622
+   },
+   "Random": {
+    "Deletion AUC (lower better)": 0.3099,
+    "Insertion AUC (higher better)": 0.3122
+   }
+  }
+ },
+ "agreement": {
+  "rho_GradCAM_LIME": {
+   "mean": 0.161,
+   "std": 0.172
+  },
+  "rho_GradCAM_SHAP": {
+   "mean": 0.326,
+   "std": 0.195
+  },
+  "rho_LIME_SHAP": {
+   "mean": 0.187,
+   "std": 0.168
+  }
+ },
+ "tumor_area_pct": null,
+ "time_per_image_s": {
+  "LIME": 6.85,
+  "SHAP": 5.67
+ }
+}

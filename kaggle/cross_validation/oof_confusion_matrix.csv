@@ -1,0 +1,5 @@
+true_label,glioma,meningioma,notumor,pituitary
+glioma,1568,34,6,13
+meningioma,37,1537,47,24
+notumor,2,17,1975,6
+pituitary,7,17,12,1721

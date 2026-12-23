@@ -1,0 +1,5 @@
+,wrong only without the component,wrong only with the full model
+w/o channel attention,17,7
+w/o spatial attention,20,8
+w/o both attentions,22,8
+w/o residual,28,4

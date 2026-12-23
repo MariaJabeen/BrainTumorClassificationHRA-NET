@@ -1,0 +1,11 @@
+{
+  "dropout": 0.5000000000000001,
+  "filters_s1": 24,
+  "filters_s2": 96,
+  "filters_s3": 128,
+  "filters_s4": 192,
+  "head_filters": 256,
+  "l2_weight": 0.0001,
+  "lr": 0.0001,
+  "optimizer": "adamw"
+}
