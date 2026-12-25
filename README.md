@@ -114,14 +114,4 @@ To evaluate without retraining, skip `01_training.ipynb`: the evaluation noteboo
 | Filters (stages 1–4), head | 24/96/128/192, 256 | 64/96/96/192, 256 |
 | Parameters | 1,108,549 | 1,074,730 |
 
-## Intended use
 
-This is research code. HRA-Net was evaluated retrospectively on public benchmark datasets with an image-level split, and it is not a medical device. It must not be used for clinical diagnosis.
-
-## Citation
-
-If you use this code, please cite the paper (reference will be added after publication).
-
-## License
-
-The code is released under the MIT License (see `LICENSE`). The datasets are subject to the licenses of their original publishers.
